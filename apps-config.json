@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "5l":["be-api-admin", "be-api-fe", "be-log", "be-job", "be-room-ai"],
+    "bbg":   ["be-api"],
+    "sy":    ["be-api"],
+    "vogue": ["fe-admin"]
+  },
+  "qa": {
+    "5l":["be-api-admin", "be-api-fe", "be-log", "be-room-ai", "fe-pc"],
+    "bbg":["be-api", "be-api-admin"]
+  },
+  "uat": {
+    "5l":["be-api-admin", "be-api-5l", "be-log", "be-job", "fe-admin-5l", "be-room-ai"],
+    "ts":["be-api-admin", "be-api-ts", "be-log"]
+  },
+  "prod": {
+    "5l":    ["be-api-5l", "fe-admin-5l"],
+    "bbg":   ["be-api-bbg", "fe-admin-bbg"]
+  }
+}
